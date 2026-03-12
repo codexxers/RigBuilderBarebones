@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".RigBuilderApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RigBuilder">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.RigBuilder">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".CpuCatalogActivity" android:exported="false" />
+        <activity android:name=".MotherboardCatalogActivity" android:exported="false" />
+        <activity android:name=".RamCatalogActivity" android:exported="false" />
+        <activity android:name=".GpuCatalogActivity" android:exported="false" />
+        <activity android:name=".StorageCatalogActivity" android:exported="false" />
+        <activity android:name=".CoolerCatalogActivity" android:exported="false" />
+        <activity android:name=".CaseCatalogActivity" android:exported="false" />
+        <activity android:name=".PsuCatalogActivity" android:exported="false" />
+        <activity android:name=".FanCatalogActivity" android:exported="false" />
+        <activity android:name=".PerformanceActivity" android:exported="false" />
+
+    </application>
+
+</manifest>
